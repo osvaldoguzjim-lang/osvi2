@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #f9fafc;
+    color: #222;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.imagen-encabezado {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    filter: brightness(55%);
+}
+
+.texto-encabezado {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.texto-encabezado h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+.texto-encabezado p {
+    font-size: 1.1em;
+}
+
+/* MENÚ */
+.menu {
+    background-color: #006494;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: #00a8e8;
+}
+
+.menu .activo {
+    background-color: #00a8e8;
+}
+
+/* CONTENIDO */
+.contenido {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.texto-historia {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    line-height: 1.6;
+}
+
+.texto-historia h2 {
+    text-align: center;
+    color: #006494;
+}
+
+.linea-tiempo {
+    margin-top: 40px;
+    border-left: 4px solid #00a8e8;
+    padding-left: 20px;
+}
+
+.evento {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.evento::before {
+    content: "";
+    position: absolute;
+    left: -12px;
+    top: 5px;
+    width: 16px;
+    height: 16px;
+    background-color: #00a8e8;
+    border-radius: 50%;
+}
+
+.evento h3 {
+    color: #006494;
+}
+
+/* PIE */
+.pie {
+    background-color: #006494;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* MÓVIL */
+@media (max-width: 768px) {
+    .contenido {
+        padding: 20px;
+    }
+
+    .texto-encabezado h1 {
+        font-size: 1.5em;
+    }
+}
